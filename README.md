@@ -2,26 +2,26 @@
   <img src=".github/banner.svg" alt="Medichat: Bot de WhatsApp para alertas de stock y recetas médicas con QR" width="100%">
 </p>
 
-# 🏥 MediChat - Bot de Notificaciones Médicas por WhatsApp
+# MediChat - Bot de Notificaciones Médicas por WhatsApp
 
 Bot de WhatsApp para el **Sistema de Gestión de Stock Médico RFID** que permite enviar notificaciones, alertas y recetas médicas directamente a pacientes y personal de salud.
 
 ---
 
-## ✨ Características
+## Características
 
-- 📱 **WhatsApp nativo** - Conexión directa sin APIs de pago
-- 🎤 **Reconocimiento de voz** - Transcripción local con Whisper (español)
-- 📋 **Envío de recetas** - Envía recetas médicas con código QR al paciente
-- 🚨 **Alertas de stock** - Notifica sobre productos con stock bajo o vencidos
-- 🔔 **Notificaciones automáticas** - Alertas a farmacéuticos y administradores
-- 💾 **Base de datos local** (SQLite) para sesiones
-- 🔗 **Integración completa** con Sistema RFID de Stock Médico
-- 🆓 **100% gratuito** - Sin costos de APIs externas
+- **WhatsApp nativo** - Conexión directa sin APIs de pago
+- **Reconocimiento de voz** - Transcripción local con Whisper (español)
+- **Envío de recetas** - Envía recetas médicas con código QR al paciente
+- **Alertas de stock** - Notifica sobre productos con stock bajo o vencidos
+- **Notificaciones automáticas** - Alertas a farmacéuticos y administradores
+- **Base de datos local** (SQLite) para sesiones
+- **Integración completa** con Sistema RFID de Stock Médico
+- **100% gratuito** - Sin costos de APIs externas
 
 ---
 
-## 📋 Requisitos Previos
+## Requisitos Previos
 
 ### 1. Node.js
 ```bash
@@ -55,7 +55,7 @@ sudo apt update && sudo apt install ffmpeg
 
 ---
 
-## 🚀 Instalación
+## Instalación
 
 ### 1. Instalar dependencias
 ```bash
@@ -106,7 +106,7 @@ En el primer inicio:
 
 ---
 
-## 🔧 Integración con Sistema RFID
+## Integración con Sistema RFID
 
 El bot se integra con el backend del Sistema RFID para:
 
@@ -126,27 +126,27 @@ El bot se integra con el backend del Sistema RFID para:
 
 ---
 
-## 💬 Funcionalidades del Bot
+## Funcionalidades del Bot
 
 ### Envío de Recetas Médicas
 Cuando se crea una receta en el Sistema RFID, el bot puede enviarla automáticamente al paciente:
 
 ```
-📋 RECETA MÉDICA
+RECETA MÉDICA
 ━━━━━━━━━━━━━━━━━━
 
-👤 Paciente: Juan Pérez
-🏥 Código: RX-2024-00123
-📅 Fecha: 26/11/2024
+Paciente: Juan Pérez
+Código: RX-2024-00123
+Fecha: 26/11/2024
 
-💊 Medicamentos:
+Medicamentos:
 • Paracetamol 500mg - 20 unidades
   Tomar 1 cada 8 horas
 
 • Amoxicilina 500mg - 21 cápsulas
   Tomar 1 cada 8 horas por 7 días
 
-👨‍⚕️ Dr. Carlos García
+Dr. Carlos García
 Colegiatura: CMP-12345
 
 [Imagen del código QR para despacho]
@@ -154,13 +154,13 @@ Colegiatura: CMP-12345
 
 ### Alertas de Stock
 ```
-🚨 ALERTA DE STOCK
+ALERTA DE STOCK
 
-⚠️ Productos con stock bajo:
+Productos con stock bajo:
 • Paracetamol 500mg: 15 unidades (mínimo: 50)
 • Ibuprofeno 400mg: 8 unidades (mínimo: 30)
 
-⏰ Productos próximos a vencer:
+Productos próximos a vencer:
 • Amoxicilina Lote L-2024-001: vence en 7 días
 ```
 
@@ -174,7 +174,7 @@ Los usuarios autorizados pueden usar:
 
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 medichat/
@@ -203,7 +203,7 @@ medichat/
 
 ---
 
-## 🔄 Flujo de Notificaciones
+## Flujo de Notificaciones
 
 1. **Evento en Sistema RFID** - Se crea receta, alerta de stock, etc.
 2. **Webhook a MediChat** - El backend RFID notifica al bot
@@ -213,17 +213,17 @@ medichat/
 
 ---
 
-## 🔐 Seguridad
+## Seguridad
 
-- ✅ Token de autenticación para API del Sistema RFID
-- ✅ Validación de números de WhatsApp autorizados
-- ✅ Logs de todas las notificaciones enviadas
-- ✅ Datos sensibles no se almacenan permanentemente
-- ✅ Sesión de WhatsApp encriptada localmente
+- Sí Token de autenticación para API del Sistema RFID
+- Sí Validación de números de WhatsApp autorizados
+- Sí Logs de todas las notificaciones enviadas
+- Sí Datos sensibles no se almacenan permanentemente
+- Sí Sesión de WhatsApp encriptada localmente
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### El QR no aparece
 ```bash
@@ -262,7 +262,7 @@ chmod 755 temp/
 
 ---
 
-## 🚀 Despliegue
+## Despliegue
 
 ### Con PM2 (Recomendado)
 ```bash
@@ -290,7 +290,7 @@ El bot se inicia automáticamente al ejecutar:
 
 ---
 
-## 📧 Soporte
+## Soporte
 
 Si tienes problemas o preguntas:
 - Revisa la sección de Troubleshooting
@@ -299,13 +299,13 @@ Si tienes problemas o preguntas:
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 MIT License - Parte del Sistema de Gestión de Stock Médico RFID
 
 ---
 
-**Desarrollado con ❤️ para instituciones de salud**
+**Desarrollado con para instituciones de salud**
 
 ---
 

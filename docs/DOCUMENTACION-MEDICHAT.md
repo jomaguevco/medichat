@@ -1,4 +1,4 @@
-# 🤖 MediChat - Chatbot de WhatsApp con IA
+# MediChat - Chatbot de WhatsApp con IA
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-18+-green?style=for-the-badge&logo=node.js" alt="Node.js">
@@ -12,7 +12,7 @@ Chatbot inteligente de WhatsApp con **reconocimiento de voz** e **Inteligencia A
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 - [Características](#-características)
 - [Arquitectura del Sistema](#-arquitectura-del-sistema)
@@ -31,21 +31,21 @@ Chatbot inteligente de WhatsApp con **reconocimiento de voz** e **Inteligencia A
 
 ---
 
-## ✨ Características
+## Características
 
-### 📱 WhatsApp Nativo
+### WhatsApp Nativo
 - **Conexión directa** con WhatsApp via Baileys
 - **100% gratuito** - Sin APIs de pago
 - **Sesión persistente** - No requiere escanear QR repetidamente
 - **Soporte multi-dispositivo** compatible
 
-### 🎤 Reconocimiento de Voz
+### Reconocimiento de Voz
 - **Transcripción local** con OpenAI Whisper
 - **Optimizado para español peruano**
 - **Procesamiento de notas de voz** en tiempo real
 - **Corrección automática** de texto transcrito
 
-### 🧠 Inteligencia Artificial
+### Inteligencia Artificial
 - **Procesador unificado de IA** para todos los mensajes
 - **Múltiples modelos** soportados (Ollama local)
 - **Detección inteligente de intenciones**
@@ -53,24 +53,24 @@ Chatbot inteligente de WhatsApp con **reconocimiento de voz** e **Inteligencia A
 - **Fuzzy matching** para nombres de productos
 - **Respuestas contextuales** basadas en historial
 
-### 🛒 Gestión de Pedidos
+### Gestión de Pedidos
 - **Flujo completo** de ventas automatizado
 - **Carrito de compras** persistente
 - **Confirmación de pedidos** interactiva
 - **Cálculo automático** de totales
 - **Validación de stock** en tiempo real
 
-### 💳 Pagos Integrados
+### Pagos Integrados
 - **QR de Yape/Plin** automático
 - **Confirmación de pago** por mensaje
 - **Links de pago** personalizados
 
-### 🔔 Notificaciones
+### Notificaciones
 - **Alertas a vendedores** cuando hay pedidos
 - **Notificaciones automáticas** a administradores
 - **Integración con sistema KARDEX**
 
-### 📊 Gestión de Sesiones
+### Gestión de Sesiones
 - **Sesiones por usuario** con timeout
 - **Historial de conversación** persistente
 - **Limpieza automática** de sesiones expiradas
@@ -78,7 +78,7 @@ Chatbot inteligente de WhatsApp con **reconocimiento de voz** e **Inteligencia A
 
 ---
 
-## 🏗️ Arquitectura del Sistema
+## Arquitectura del Sistema
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -135,7 +135,7 @@ Chatbot inteligente de WhatsApp con **reconocimiento de voz** e **Inteligencia A
 
 ---
 
-## 📋 Requisitos Previos
+## Requisitos Previos
 
 ### Software Requerido
 
@@ -184,7 +184,7 @@ ollama pull llama3.2
 
 ---
 
-## 🚀 Instalación
+## Instalación
 
 ### 1. Clonar el Repositorio
 ```bash
@@ -229,7 +229,7 @@ YAPE_NAME=Tu Negocio
 PLIN_NUMBER=987654321
 
 # Configuración del bot
-WELCOME_MESSAGE=¡Hola! 👋 Soy el asistente virtual de la farmacia.
+WELCOME_MESSAGE=¡Hola! Soy el asistente virtual de la farmacia.
 CONFIRMATION_TIMEOUT=10
 TIMEZONE=America/Lima
 ```
@@ -256,7 +256,7 @@ npm start
 
 ---
 
-## ⚙️ Configuración
+## Configuración
 
 ### Archivo de Configuración Principal
 `config/config.js`:
@@ -310,7 +310,7 @@ module.exports = {
 
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 medichat/
@@ -388,7 +388,7 @@ medichat/
 
 ---
 
-## 🔌 Módulos del Sistema
+## Módulos del Sistema
 
 ### 1. WhatsApp Handler (`whatsapp-baileys.js`)
 - **Conexión con WhatsApp** usando @whiskeysockets/baileys
@@ -434,7 +434,7 @@ medichat/
 
 ---
 
-## 🧠 Procesamiento de IA
+## Procesamiento de IA
 
 ### Intenciones Soportadas
 
@@ -519,10 +519,10 @@ medichat/
 │   - Añadir botones/opciones                                      │
 │                                                                  │
 │   Resultado:                                                     │
-│   "✅ Agregado al carrito:                                       │
+│   "Sí Agregado al carrito:                                       │
 │    • 2x Paracetamol 500mg - S/ 5.50 c/u                         │
 │                                                                  │
-│    📦 Tu carrito:                                                │
+│    Tu carrito:                                                │
 │    Total: S/ 11.00                                               │
 │                                                                  │
 │    Escribe CONFIRMO para finalizar"                             │
@@ -548,7 +548,7 @@ El sistema utiliza múltiples técnicas para encontrar productos:
 
 ---
 
-## 🔄 Flujo de Conversación
+## Flujo de Conversación
 
 ### Flujo de Pedido Completo
 
@@ -558,12 +558,12 @@ El sistema utiliza múltiples técnicas para encontrar productos:
 │                                                                       │
 │  Usuario: "Hola"                                                      │
 │                                                                       │
-│  Bot: "👋 ¡Hola! Soy el asistente virtual de la farmacia.            │
+│  Bot: "¡Hola! Soy el asistente virtual de la farmacia.            │
 │        ¿En qué puedo ayudarte?                                        │
 │                                                                       │
-│        🛍️ Ver productos: Escribe CATALOGO                            │
-│        🛒 Hacer pedido: Dime qué necesitas                            │
-│        ❓ Ayuda: Escribe AYUDA"                                        │
+│        Ver productos: Escribe CATALOGO                            │
+│        Hacer pedido: Dime qué necesitas                            │
+│        Ayuda: Escribe AYUDA"                                        │
 └────────────────────────────────┬─────────────────────────────────────┘
                                  │
                                  ▼
@@ -572,11 +572,11 @@ El sistema utiliza múltiples técnicas para encontrar productos:
 │                                                                       │
 │  Usuario: "Quiero 2 paracetamol y 1 ibuprofeno"                       │
 │                                                                       │
-│  Bot: "✅ Agregado al carrito:                                        │
+│  Bot: "Sí Agregado al carrito:                                        │
 │        • 2x Paracetamol 500mg - S/ 5.50 c/u                          │
 │        • 1x Ibuprofeno 400mg - S/ 8.00 c/u                           │
 │                                                                       │
-│        📦 Total: S/ 19.00                                             │
+│        Total: S/ 19.00                                             │
 │                                                                       │
 │        ¿Deseas agregar algo más?                                      │
 │        Escribe CONFIRMO para finalizar"                               │
@@ -588,15 +588,15 @@ El sistema utiliza múltiples técnicas para encontrar productos:
 │                                                                       │
 │  Usuario: "CONFIRMO"                                                  │
 │                                                                       │
-│  Bot: "🎉 ¡Pedido confirmado!                                         │
+│  Bot: "¡Pedido confirmado!                                         │
 │                                                                       │
-│        📋 Resumen:                                                    │
+│        Resumen:                                                    │
 │        • 2x Paracetamol 500mg - S/ 11.00                             │
 │        • 1x Ibuprofeno 400mg - S/ 8.00                               │
 │        ─────────────────────                                          │
-│        💰 Total: S/ 19.00                                             │
+│        Total: S/ 19.00                                             │
 │                                                                       │
-│        💳 ¿Cómo deseas pagar?                                         │
+│        ¿Cómo deseas pagar?                                         │
 │        • Escribe YAPE para pagar con Yape                             │
 │        • Escribe PLIN para pagar con Plin"                            │
 └────────────────────────────────┬─────────────────────────────────────┘
@@ -607,7 +607,7 @@ El sistema utiliza múltiples técnicas para encontrar productos:
 │                                                                       │
 │  Usuario: "YAPE"                                                      │
 │                                                                       │
-│  Bot: "📱 Pago con Yape                                               │
+│  Bot: "Pago con Yape                                               │
 │                                                                       │
 │        Monto: S/ 19.00                                                │
 │        Número: 987654321                                              │
@@ -625,19 +625,19 @@ El sistema utiliza múltiples técnicas para encontrar productos:
 │                                                                       │
 │  Usuario: "PAGADO"                                                    │
 │                                                                       │
-│  Bot: "✅ ¡Gracias por tu compra!                                     │
+│  Bot: "Sí ¡Gracias por tu compra!                                     │
 │                                                                       │
 │        Tu pedido #1234 ha sido registrado.                            │
 │        Un vendedor se comunicará contigo pronto.                      │
 │                                                                       │
-│        📞 Si tienes dudas, escribe AYUDA                              │
-│        ¡Hasta pronto! 👋"                                              │
+│        Si tienes dudas, escribe AYUDA                              │
+│        ¡Hasta pronto! "                                              │
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## 🔗 API REST
+## API REST
 
 El bot expone endpoints para integración externa:
 
@@ -708,7 +708,7 @@ GET /debug/ollama
 
 ---
 
-## 🔗 Integración con KARDEX
+## Integración con KARDEX
 
 ### Conexión API REST
 
@@ -756,7 +756,7 @@ const [productos] = await pool.execute(`
 
 ---
 
-## 🎮 Comandos del Bot
+## Comandos del Bot
 
 | Comando | Acción |
 |---------|--------|
@@ -772,7 +772,7 @@ const [productos] = await pool.execute(`
 
 ---
 
-## 🚀 Despliegue
+## Despliegue
 
 ### PM2 (Producción Local)
 ```bash
@@ -825,7 +825,7 @@ docker run -d -p 3001:3001 --name medichat medichat
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### El QR no aparece
 ```bash
@@ -888,7 +888,7 @@ mysql -u root -p kardex_db -e "SELECT 1"
 
 ---
 
-## 📊 Métricas y Logs
+## Métricas y Logs
 
 ### Ubicación de Logs
 ```
@@ -911,7 +911,7 @@ GET /debug-status
 
 ---
 
-## 📧 Soporte
+## Soporte
 
 - **Repositorio:** https://github.com/jomaguevco/medichat
 - **Issues:** Reportar problemas en GitHub
@@ -919,11 +919,11 @@ GET /debug-status
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 MIT License - Uso libre para proyectos personales y comerciales.
 
 ---
 
-**Desarrollado con ❤️ para farmacias y negocios**
+**Desarrollado con para farmacias y negocios**
 
