@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="Medichat: Bot de WhatsApp para alertas de stock y recetas médicas con QR" width="100%">
+</p>
+
 # 🏥 MediChat - Bot de Notificaciones Médicas por WhatsApp
 
 Bot de WhatsApp para el **Sistema de Gestión de Stock Médico RFID** que permite enviar notificaciones, alertas y recetas médicas directamente a pacientes y personal de salud.
@@ -302,3 +306,9 @@ MIT License - Parte del Sistema de Gestión de Stock Médico RFID
 ---
 
 **Desarrollado con ❤️ para instituciones de salud**
+
+---
+
+<p align="center">
+  <sub>Hecho por <a href="https://github.com/jomaguevco">José Mariano Guevara</a> · Chiclayo, Perú</sub>
+</p>
